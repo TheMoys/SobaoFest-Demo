@@ -1,0 +1,23 @@
+# Dependencies
+node_modules/
+functions/node_modules/
+
+# Build outputs
+dist/
+functions/lib/
+
+# Environment variables
+.env.local
+.env.*.local
+functions/.env
+functions/.env.*
+!functions/.env.example
+
+# Firebase debug & cache
+firebase-debug.log*
+firestore-debug.log*
+ui-debug.log*
+.firebase/
+
+# OS
+.DS_Store
